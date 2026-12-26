@@ -42,6 +42,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:106f3319-83e8-45e1-9eb6-8a1de80052d8": {
+    "date": "2026-12-18",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Showpo (fashion retailer, Yotpo third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:11a0a8b1-87d4-4e63-ab84-8c93589c9bfb": {
     "date": "2026-12-17",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -70,6 +78,14 @@
     "date": "2026-12-24",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
     "org": "IPC Health (Melbourne community health provider)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
+   "breach:28d0eb09-da21-44d2-8d2b-6925d76d3230": {
+    "date": "2026-12-18",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "ToniMay (jewellery and fashion retailer, Yotpo third-party breach)",
     "people": null,
     "sensitive": false,
     "status": "confirmed"
@@ -158,6 +174,22 @@
     "date": "2026-12-17",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
     "org": "Independence Australia (health products retailer, Yotpo third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
+   "breach:4374854f-581a-4072-bec4-083d053cbc5b": {
+    "date": "2026-12-18",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Eckersley's Art & Craft (craft retailer, Yotpo third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
+   "breach:46a6159e-7c09-4773-9fed-a02ed8b50d7b": {
+    "date": "2026-12-18",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Princess Polly (fashion retailer, Yotpo third-party breach)",
     "people": null,
     "sensitive": false,
     "status": "confirmed"
@@ -402,6 +434,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:93a6b029-0a0b-4bd7-9ca3-4a5c4cd6e367": {
+    "date": "2026-12-21",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "City Chic (women's fashion retailer, Yotpo third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:95761ded-711d-4166-9fd5-357895e63a73": {
     "date": "2026-12-17",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -482,6 +522,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:b1daf6ed-9fac-48d4-8d1b-06d52e414858": {
+    "date": "2026-12-19",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Bulk Nutrients (supplements brand, Yotpo third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:b917a1e2-073a-4163-9a60-b001eeb7400e": {
     "date": "2026-12-22",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -530,6 +578,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:c48c2829-c490-4c5e-95b6-5312542f65ad": {
+    "date": "2026-12-21",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Boori (children's furniture retailer, Yotpo third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:c8689b7b-b567-49a0-9b7b-358666291566": {
     "date": "2026-12-18",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -566,6 +622,14 @@
     "date": "2026-12-21",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
     "org": "Dicker Data (IT distributor, partners' Microsoft tenancies)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
+   "breach:dbbecb33-0e6d-41b0-bbb1-d308ec65e718": {
+    "date": "2026-12-19",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Macro Mike (health food and supplements brand, Yotpo third-party breach)",
     "people": null,
     "sensitive": false,
     "status": "confirmed"
@@ -1855,6 +1919,7 @@
   "au_breaches:breach:103e8716-d711-4a02-bc2a-0b0fc85adfac": "2026-12-25",
   "au_breaches:breach:1059ad79-d31b-4f95-87e1-4884acd22cfd": "2026-12-12",
   "au_breaches:breach:1061e1cf-d49c-49ec-bae5-46e06f8ab544": "2026-12-18",
+  "au_breaches:breach:106f3319-83e8-45e1-9eb6-8a1de80052d8": "2026-12-26",
   "au_breaches:breach:1151a089-c737-415c-b444-54551307da06": "2026-12-12",
   "au_breaches:breach:11a0a8b1-87d4-4e63-ab84-8c93589c9bfb": "2026-12-22",
   "au_breaches:breach:1280f1c3-83fb-46db-972e-bf43ab15ffaa": "2026-12-22",
@@ -1870,6 +1935,7 @@
   "au_breaches:breach:20e84e94-0558-4632-b3d6-1733517ffda7": "2026-12-12",
   "au_breaches:breach:21888f26-aced-48e7-9740-7e3e6b48cf89": "2026-12-12",
   "au_breaches:breach:229adcd6-38bd-4e52-8dca-9fc2f5b9e13b": "2026-12-12",
+  "au_breaches:breach:28d0eb09-da21-44d2-8d2b-6925d76d3230": "2026-12-26",
   "au_breaches:breach:297c3176-57a8-4d7f-b174-ec5be42729aa": "2026-12-13",
   "au_breaches:breach:298f9984-2b5d-4413-8a62-660e91d1b8d2": "2026-12-16",
   "au_breaches:breach:2a7b561d-4373-4227-adf8-129a014393be": "2026-12-25",
@@ -1890,6 +1956,8 @@
   "au_breaches:breach:3b60cf3f-f8a4-4f09-834d-6a596023bb77": "2026-12-18",
   "au_breaches:breach:3ee508b7-b67b-4d64-b215-eb56590539aa": "2026-12-22",
   "au_breaches:breach:4073cf9d-c2fd-4bac-8539-27f5e322d7c8": "2026-12-23",
+  "au_breaches:breach:4374854f-581a-4072-bec4-083d053cbc5b": "2026-12-26",
+  "au_breaches:breach:46a6159e-7c09-4773-9fed-a02ed8b50d7b": "2026-12-26",
   "au_breaches:breach:46fd1412-967c-48c9-8607-f21d779f74b6": "2026-12-12",
   "au_breaches:breach:4728bdc5-bea0-4953-999c-aaf93c6c48ed": "2026-12-12",
   "au_breaches:breach:47aa6203-253b-4fb2-86cd-f11b36901909": "2026-12-26",
@@ -1957,6 +2025,7 @@
   "au_breaches:breach:8f6163ed-dd24-41eb-8877-457c2dda48d5": "2026-12-18",
   "au_breaches:breach:91592115-5688-4587-a93a-8ba14a7ec12d": "2026-12-12",
   "au_breaches:breach:93719932-5e77-4656-af59-384bd8dc1c8a": "2026-12-22",
+  "au_breaches:breach:93a6b029-0a0b-4bd7-9ca3-4a5c4cd6e367": "2026-12-26",
   "au_breaches:breach:946ca96b-e295-4316-bc83-2af5f9d2bf57": "2026-12-12",
   "au_breaches:breach:95761ded-711d-4166-9fd5-357895e63a73": "2026-12-22",
   "au_breaches:breach:96665eff-ec3e-428a-934f-02fc8ce27d21": "2026-12-18",
@@ -1980,6 +2049,7 @@
   "au_breaches:breach:aec95d69-0816-463b-81ef-0c1b41f03ddf": "2026-12-23",
   "au_breaches:breach:b030d266-20c0-46b8-8133-371e5f77f0b8": "2026-12-17",
   "au_breaches:breach:b0ea3150-bd3c-4e55-91c0-372cc5c54fd0": "2026-12-12",
+  "au_breaches:breach:b1daf6ed-9fac-48d4-8d1b-06d52e414858": "2026-12-26",
   "au_breaches:breach:b4f5dfe3-2f3a-4d4a-a31d-136f60bc12e1": "2026-12-15",
   "au_breaches:breach:b62b2b05-22f3-4948-8756-e848375c0482": "2026-12-15",
   "au_breaches:breach:b917a1e2-073a-4163-9a60-b001eeb7400e": "2026-12-24",
@@ -1991,6 +2061,7 @@
   "au_breaches:breach:c2165289-b962-4f3a-bdb6-2885513535fb": "2026-12-17",
   "au_breaches:breach:c2494bfd-926e-40dd-add9-be12f6eb910d": "2026-12-12",
   "au_breaches:breach:c4043b43-1ba9-4de5-9935-ce7928fb0ded": "2026-12-18",
+  "au_breaches:breach:c48c2829-c490-4c5e-95b6-5312542f65ad": "2026-12-26",
   "au_breaches:breach:c6421462-17cd-465c-9696-fa80c688bc02": "2026-12-17",
   "au_breaches:breach:c68daee5-89f6-49e5-800a-226b039631ae": "2026-12-12",
   "au_breaches:breach:c8689b7b-b567-49a0-9b7b-358666291566": "2026-12-20",
@@ -2005,6 +2076,7 @@
   "au_breaches:breach:cf0a57e1-406d-4e0f-8a52-5006563e34f0": "2026-12-13",
   "au_breaches:breach:cfcaa16d-5229-4937-ad6c-23ea540cb546": "2026-12-21",
   "au_breaches:breach:d65e50cb-836d-41fc-a9b8-cb17b08cb375": "2026-12-12",
+  "au_breaches:breach:dbbecb33-0e6d-41b0-bbb1-d308ec65e718": "2026-12-26",
   "au_breaches:breach:dc67c085-c848-4496-aaef-f6cce9ae3697": "2026-12-22",
   "au_breaches:breach:dcc49cad-5059-47fe-a60c-ef14c181a2c0": "2026-12-22",
   "au_breaches:breach:ddb586b2-1a33-475f-afa2-4112e623b88d": "2026-12-25",
@@ -2417,10 +2489,21 @@
   },
   "yotpo": {
    "first": "2026-12-19",
-   "last": "2026-12-24",
+   "last": "2026-12-27",
    "name": "Yotpo",
-   "orgs": 26,
-   "pending": [],
+   "orgs": 28,
+   "pending": [
+    {
+     "affected": "Not disclosed",
+     "org": "City Chic (women's fashion retailer)",
+     "status": "confirmed"
+    },
+    {
+     "affected": "",
+     "org": "Boori (children's furniture retailer)",
+     "status": "confirmed"
+    }
+   ],
    "source": "au_breaches"
   }
  }

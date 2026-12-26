@@ -162,6 +162,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:47aa6203-253b-4fb2-86cd-f11b36901909": {
+    "date": "2026-12-22",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Marine and Safety Tasmania (MAST)",
+    "people": null,
+    "sensitive": false,
+    "status": "investigating"
+   },
    "breach:47e7ac97-f8ea-4156-82a0-e83eb65d063d": {
     "date": "2026-12-18",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -1884,6 +1892,7 @@
   "au_breaches:breach:4073cf9d-c2fd-4bac-8539-27f5e322d7c8": "2026-12-23",
   "au_breaches:breach:46fd1412-967c-48c9-8607-f21d779f74b6": "2026-12-12",
   "au_breaches:breach:4728bdc5-bea0-4953-999c-aaf93c6c48ed": "2026-12-12",
+  "au_breaches:breach:47aa6203-253b-4fb2-86cd-f11b36901909": "2026-12-26",
   "au_breaches:breach:47e7ac97-f8ea-4156-82a0-e83eb65d063d": "2026-12-18",
   "au_breaches:breach:4ab66a06-64ca-408e-b8e9-7b6bf471714f": "2026-12-12",
   "au_breaches:breach:4d7e9b1f-fd1f-413c-91d3-d12c50f0c432": "2026-12-12",

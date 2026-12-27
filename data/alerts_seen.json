@@ -98,6 +98,14 @@
     "sensitive": false,
     "status": "investigating"
    },
+   "breach:319f6190-5cc9-4533-acd4-1ab913026c90": {
+    "date": "2026-12-21",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Farmers Pick (fruit and vegetable delivery, Yotpo third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:323f69c2-a559-444a-8fe1-dd144897da6e": {
     "date": "2026-12-19",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -270,9 +278,9 @@
     "date": "2026-12-25",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
     "org": "Electrolux Australia (Electrolux, Westinghouse, AEG, Beefeater and Unilux online stores)",
-    "people": null,
-    "sensitive": false,
-    "status": "investigating"
+    "people": 18000,
+    "sensitive": true,
+    "status": "confirmed"
    },
    "breach:67712611-adfc-4399-9eaa-231b2b794649": {
     "date": "2026-12-18",
@@ -710,6 +718,14 @@
     "date": "2026-12-22",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
     "org": "JB Hi-Fi (Bazaarvoice third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
+   "breach:f9a8d342-087c-4a76-a043-b6a96c730c0d": {
+    "date": "2026-12-23",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Hello Molly (fashion retailer, Yotpo third-party breach)",
     "people": null,
     "sensitive": false,
     "status": "confirmed"
@@ -1939,6 +1955,7 @@
   "au_breaches:breach:297c3176-57a8-4d7f-b174-ec5be42729aa": "2026-12-13",
   "au_breaches:breach:298f9984-2b5d-4413-8a62-660e91d1b8d2": "2026-12-16",
   "au_breaches:breach:2a7b561d-4373-4227-adf8-129a014393be": "2026-12-25",
+  "au_breaches:breach:319f6190-5cc9-4533-acd4-1ab913026c90": "2026-12-27",
   "au_breaches:breach:323f69c2-a559-444a-8fe1-dd144897da6e": "2026-12-20",
   "au_breaches:breach:3291291d-5a2c-46f3-8b56-870a15235641": "2026-12-23",
   "au_breaches:breach:339daeac-584e-49b4-b844-78bd381482b0": "2026-12-23",
@@ -2101,6 +2118,7 @@
   "au_breaches:breach:f40ca7b6-0499-4b6e-a069-99f7ea0ffe79": "2026-12-12",
   "au_breaches:breach:f4b05a96-70b4-4c70-97a3-f960dacd7432": "2026-12-17",
   "au_breaches:breach:f5ed319d-e7bb-429e-859a-027a12308304": "2026-12-16",
+  "au_breaches:breach:f9a8d342-087c-4a76-a043-b6a96c730c0d": "2026-12-27",
   "au_breaches:breach:fb071cd1-1e73-4588-ae5b-3fde4a7ac607": "2026-12-17",
   "au_breaches:breach:fbad79b2-a54d-4217-9b81-ce7fe3356dfd": "2026-12-17",
   "au_breaches:breach:fd8b564c-940e-4baa-ab9c-cf3238d02e67": "2026-12-12",
@@ -2492,8 +2510,19 @@
    "first": "2026-12-19",
    "last": "2026-12-27",
    "name": "Yotpo",
-   "orgs": 28,
-   "pending": [],
+   "orgs": 30,
+   "pending": [
+    {
+     "affected": "Not disclosed",
+     "org": "Farmers Pick (fruit and vegetable delivery)",
+     "status": "confirmed"
+    },
+    {
+     "affected": "Not disclosed",
+     "org": "Hello Molly (fashion retailer)",
+     "status": "confirmed"
+    }
+   ],
    "source": "au_breaches"
   }
  }

@@ -266,6 +266,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:5d860e77-f6e2-401b-9546-1a79cd29288a": {
+    "date": "2026-12-28",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Synnex Australia (IT distributor, customers' Microsoft tenancies)",
+    "people": null,
+    "sensitive": false,
+    "status": "investigating"
+   },
    "breach:5eaf6655-5ad8-457e-b90b-97b5a60ac1d9": {
     "date": "2026-12-22",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -1995,6 +2003,7 @@
   "au_breaches:breach:59d9ecf4-f507-4827-a591-6e386e04cd14": "2026-12-20",
   "au_breaches:breach:5b190ab6-cb17-46cc-bcb7-a17d27d10ebd": "2026-12-12",
   "au_breaches:breach:5c21a06d-2e14-4313-abb1-59d2e33d8a31": "2026-12-12",
+  "au_breaches:breach:5d860e77-f6e2-401b-9546-1a79cd29288a": "2026-12-27",
   "au_breaches:breach:5d8960c8-4160-46b0-aa2c-0407f5a4e65c": "2026-12-12",
   "au_breaches:breach:5e187c22-a67c-40fc-ac40-36c29b370a07": "2026-12-13",
   "au_breaches:breach:5eaf6655-5ad8-457e-b90b-97b5a60ac1d9": "2026-12-25",

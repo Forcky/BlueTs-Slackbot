@@ -546,6 +546,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:b81bfe9d-e529-44c0-8c14-da9e795226ff": {
+    "date": "2026-12-27",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "ConnectWise (Australian partner portal)",
+    "people": null,
+    "sensitive": false,
+    "status": "resolved"
+   },
    "breach:b917a1e2-073a-4163-9a60-b001eeb7400e": {
     "date": "2026-12-22",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -2078,6 +2086,7 @@
   "au_breaches:breach:b1daf6ed-9fac-48d4-8d1b-06d52e414858": "2026-12-26",
   "au_breaches:breach:b4f5dfe3-2f3a-4d4a-a31d-136f60bc12e1": "2026-12-15",
   "au_breaches:breach:b62b2b05-22f3-4948-8756-e848375c0482": "2026-12-15",
+  "au_breaches:breach:b81bfe9d-e529-44c0-8c14-da9e795226ff": "2026-12-28",
   "au_breaches:breach:b917a1e2-073a-4163-9a60-b001eeb7400e": "2026-12-24",
   "au_breaches:breach:bb5c4d21-c349-4295-a9dc-30e9133e8d00": "2026-12-15",
   "au_breaches:breach:be47853c-d4d4-4e7e-bfeb-2f95af14d1d0": "2026-12-20",

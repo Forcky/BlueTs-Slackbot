@@ -2472,7 +2472,7 @@
   "unit42:https://unit42.paloaltonetworks.com/?p=192679": "2026-12-23"
  },
  "supplier_summary": {
-  "au_breaches": "2026-12-27"
+  "au_breaches": "2026-12-28"
  },
  "suppliers": {
   "bazaarvoice": {
@@ -2520,18 +2520,7 @@
    "last": "2026-12-27",
    "name": "Yotpo",
    "orgs": 30,
-   "pending": [
-    {
-     "affected": "Not disclosed",
-     "org": "Farmers Pick (fruit and vegetable delivery)",
-     "status": "confirmed"
-    },
-    {
-     "affected": "Not disclosed",
-     "org": "Hello Molly (fashion retailer)",
-     "status": "confirmed"
-    }
-   ],
+   "pending": [],
    "source": "au_breaches"
   }
  }

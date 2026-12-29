@@ -272,7 +272,7 @@
     "org": "Synnex Australia (IT distributor, customers' Microsoft tenancies)",
     "people": null,
     "sensitive": false,
-    "status": "investigating"
+    "status": "confirmed"
    },
    "breach:5eaf6655-5ad8-457e-b90b-97b5a60ac1d9": {
     "date": "2026-12-22",
@@ -638,7 +638,7 @@
     "date": "2026-12-24",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
     "org": "Canberra Health Services (Everlight Radiology third-party breach)",
-    "people": null,
+    "people": 380,
     "sensitive": true,
     "status": "confirmed"
    },

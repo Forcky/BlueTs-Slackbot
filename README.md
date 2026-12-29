@@ -1,13 +1,12 @@
-# Fire Index (new name coming soon)
+# BlueTs Slackbot
 
 A Slack bot for a blue team. It watches public threat feeds and posts what matters to the
 team's channels: a daily "how on fire is the world" gauge, breach and ransomware alerts,
 new exploited vulnerabilities and government advisories, slash commands for looking up a
 CVE or an indicator, and a Friday roundup.
 
-> **Pending a new name.** This started as a single "how on fire is the world" gauge, which is
-> where the Fire Index name and the repo name come from. It does a lot more now, so the team
-> is picking a new name. Expect the bot, the Slack app and this repo to be renamed.
+> Formerly **Fire Index**. It started as a single "how on fire is the world" gauge, so the
+> Python package is still called `fireindex`.
 
 ![Sample gauge](docs/sample.png)
 
@@ -15,8 +14,8 @@ CVE or an indicator, and a Friday roundup.
 
 | Feature | What gets posted | When | Runs on |
 |---|---|---|---|
-| [Daily gauge](#daily-gauge) | A 0 to 10 cyber threat score with a gauge image and the top items behind it | 7:30am Hobart, weekdays | GitHub Actions |
-| [Breach alerts](#breach-alerts) | Each new Australian data breach | Checked every 15 minutes | GitHub Actions |
+| [Daily gauge](#daily-gauge) | A 0 to 10 cyber threat score with a gauge image and the top items behind it | Shortly after 7am Hobart, weekdays | GitHub Actions |
+| [Breach alerts](#breach-alerts) | Each new Australian data breach, with victims of the same supplier breach grouped into a daily summary | Checked every 15 minutes | GitHub Actions |
 | [Ransomware claims](#ransomware-claims-against-australian-organisations) | Each new leak-site claim against an Australian organisation | Checked every 15 minutes | GitHub Actions |
 | [Advisories](#advisories-cisa-kev-and-acsc) | New CISA KEV entries and ASD's ACSC alerts and advisories | Checked every 15 minutes | GitHub Actions (ACSC from an Australian IP) |
 | [`/cve`](#slash-commands-cve-and-ioc) | Score, exploit status, EPSS and a plain-English summary for a CVE | On demand | Always-on listener (Docker) |
@@ -29,7 +28,7 @@ slash commands need an always-on box, because Slack expects an answer within 3 s
 
 ## Daily gauge
 
-Posts a 0 to 10 cyber threat gauge to Slack at 7:30am Hobart time, Monday to Friday.
+Posts a 0 to 10 cyber threat gauge to Slack shortly after 7am Hobart time, Monday to Friday.
 
 Five public signals, weighted (all numbers live in [`config.yaml`](config.yaml)):
 
@@ -51,8 +50,8 @@ Five public signals, weighted (all numbers live in [`config.yaml`](config.yaml))
   only an attacker's claim. The fortnight's total is normalised like the others, against the
   baseline windows the bot's history covers. The feed only lists the newest 60 or so entries,
   so the alerts job keeps its own record of them (`breach_log` in `data/alerts_seen.json`);
-  until that covers four weeks, the signal shows as unavailable. A single breach of 5 million people or more sets
-  the signal to 10.
+  if that record ever covers less than about four weeks, the signal shows as unavailable. A
+  single breach of 5 million people or more sets the signal to 10.
 - **NVD:** NVD's own analysts now score only a few percent of new CVEs, and the API's severity
   filter only sees those. So the bot fetches every CVE in the range and rates each one itself:
   NVD's score where it exists, otherwise the vendor's (CNA) score. New CVEs take a few days to
@@ -150,6 +149,7 @@ Also in the advisories channel, from each vendor's free public source:
 - **Patch days:** when a vendor publishes more than a few advisories at once (`digest_over`),
   they arrive as one message listing them, most severe first.
 - **Research blogs** go to `SLACK_RESEARCH_CHANNEL_ID` if that secret is set, otherwise the advisories channel.
+- **F5 Labs** is `optional`, because f5.com blocks some GitHub runners for hours at a time.
 - **Tuning:** `min_severity`, `include` / `exclude` (title regexes) and `digest_over` work on any source.
 
 ## Slash commands: `/cve` and `/ioc`
@@ -201,7 +201,8 @@ Each `/ioc` key is optional: a source without a key is left out of the reply.
 Friday at about 3pm Hobart time, covering the last 7 days:
 
 1. **Gauge trend:** each day's score, the weekly average and the change on last week.
-2. **Top breaches:** the three biggest breaches on the IronSights tracker, ranked by the gauge's impact points.
+2. **Top breaches:** the three biggest breaches on the IronSights tracker (including any that have
+   already dropped off its feed), ranked by the gauge's impact points.
 3. **New on CISA KEV:** how many were added, how many are linked to ransomware, and the first five.
 4. **One notable read:** put a link (and an optional note after `|`) in
    [`data/notable_read.txt`](data/notable_read.txt) during the week, or pass `read_url` when
@@ -224,10 +225,11 @@ going instead ([`scripts/alerts_loop.sh`](scripts/alerts_loop.sh)). One run chec
 minutes for about 5h40m, then starts the next run. While it runs, it also starts the daily
 gauge if today hasn't been posted (as a normal scheduled-style run, so the 7 to 9am weekday
 window and once-a-day checks still apply). The crons in the workflows only restart the chain
-if it ever breaks. To start it by hand, run **Alerts** with `loop` ticked.
+if it ever breaks. To start it by hand, run **Breach alerts** with `loop` ticked.
 
 - [`daily.yml`](.github/workflows/daily.yml) also has its own crons at 20:30 and 21:30 UTC,
-  Sunday to Thursday (Hobart is UTC+10 or UTC+11, so one of those is 7:30am local). The
+  Sunday to Thursday (Hobart is UTC+10 or UTC+11, so one of those is 7:30am local), as a
+  backup in case the loop hasn't started it. The
   script only posts between 7:00 and 8:59 Hobart on a weekday, and only once a day.
 - Run any job by hand from the **Actions** tab. Manual runs are dry runs by default, and the
   gauge run uploads its PNG and caption as a workflow artifact.

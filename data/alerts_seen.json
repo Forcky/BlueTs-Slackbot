@@ -738,6 +738,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:f74c7487-1aee-4975-8f12-402d7d44c92d": {
+    "date": "2026-12-30",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Culture Kings (streetwear retailer, Yotpo third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:f9a8d342-087c-4a76-a043-b6a96c730c0d": {
     "date": "2026-12-23",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -2136,6 +2144,7 @@
   "au_breaches:breach:f40ca7b6-0499-4b6e-a069-99f7ea0ffe79": "2026-12-12",
   "au_breaches:breach:f4b05a96-70b4-4c70-97a3-f960dacd7432": "2026-12-17",
   "au_breaches:breach:f5ed319d-e7bb-429e-859a-027a12308304": "2026-12-16",
+  "au_breaches:breach:f74c7487-1aee-4975-8f12-402d7d44c92d": "2026-12-30",
   "au_breaches:breach:f9a8d342-087c-4a76-a043-b6a96c730c0d": "2026-12-27",
   "au_breaches:breach:fb071cd1-1e73-4588-ae5b-3fde4a7ac607": "2026-12-17",
   "au_breaches:breach:fbad79b2-a54d-4217-9b81-ce7fe3356dfd": "2026-12-17",
@@ -2545,10 +2554,16 @@
   },
   "yotpo": {
    "first": "2026-12-19",
-   "last": "2026-12-27",
+   "last": "2026-12-30",
    "name": "Yotpo",
-   "orgs": 30,
-   "pending": [],
+   "orgs": 31,
+   "pending": [
+    {
+     "affected": "Not disclosed",
+     "org": "Culture Kings (streetwear retailer)",
+     "status": "confirmed"
+    }
+   ],
    "source": "au_breaches"
   }
  }

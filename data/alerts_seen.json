@@ -410,6 +410,14 @@
     "sensitive": false,
     "status": "investigating"
    },
+   "breach:8663d09c-ec7c-49c4-bdfa-01564e23b632": {
+    "date": "2026-12-30",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Programmed (staffing and maintenance, FastTrack360 third-party breach)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:8a20aee2-8c75-4f7c-841c-3e018f05818b": {
     "date": "2026-12-17",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -626,6 +634,14 @@
     "sensitive": false,
     "status": "investigating"
    },
+   "breach:cd147040-2252-4761-9c9e-44f3075b13d1": {
+    "date": "2026-12-23",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Access Software Australia (FastTrack360 recruitment and payroll platform)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:cd4d0002-140b-475d-9676-647f451d54ae": {
     "date": "2026-12-24",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -706,6 +722,14 @@
     "sensitive": true,
     "status": "confirmed"
    },
+   "breach:e6c39cbc-09d2-4e13-9ca1-6139e3c2f113": {
+    "date": "2026-12-29",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "MyBudget (mobile app and client portal)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:e9f7f15c-2258-4a5d-b628-9a140fd0d3bb": {
     "date": "2026-12-23",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -726,6 +750,14 @@
     "date": "2026-12-23",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
     "org": "SW Accountants & Advisors (sw-au.com)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
+   "breach:f078527e-604d-4f78-b20c-70f2e6cff5e4": {
+    "date": "2026-12-31",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Equifax Australia (credit files accessed with a lender's credentials)",
     "people": null,
     "sensitive": false,
     "status": "confirmed"
@@ -2059,6 +2091,7 @@
   "au_breaches:breach:82213efe-ba02-498d-8eb8-11dbe433a74f": "2026-12-25",
   "au_breaches:breach:82defdc6-ddd4-4b81-adc1-4c148ebca88f": "2026-12-23",
   "au_breaches:breach:83a0bf44-42a7-40aa-9b00-fe2f3e25e6d2": "2026-12-12",
+  "au_breaches:breach:8663d09c-ec7c-49c4-bdfa-01564e23b632": "2026-12-31",
   "au_breaches:breach:8a20aee2-8c75-4f7c-841c-3e018f05818b": "2026-12-23",
   "au_breaches:breach:8c6a85ca-7c65-47e7-95b7-15f8401ab199": "2026-12-19",
   "au_breaches:breach:8c7e5857-7791-4ce9-b975-bef37e575530": "2026-12-12",
@@ -2113,6 +2146,7 @@
   "au_breaches:breach:cb52cd05-582a-4cb4-8eea-72351c4c4f94": "2026-12-22",
   "au_breaches:breach:cb6f1ffa-3fd7-40a7-b19a-cab45775c78f": "2026-12-23",
   "au_breaches:breach:cb9ce288-2eaf-40bd-ad4e-0f3d95b4ceb5": "2026-12-17",
+  "au_breaches:breach:cd147040-2252-4761-9c9e-44f3075b13d1": "2026-12-31",
   "au_breaches:breach:cd4d0002-140b-475d-9676-647f451d54ae": "2026-12-26",
   "au_breaches:breach:cdd37b76-84f6-43e0-8e06-d7a4453fe3ed": "2026-12-24",
   "au_breaches:breach:cefbffaa-f791-445c-a4e1-1fa85aeba7ea": "2026-12-17",
@@ -2129,6 +2163,7 @@
   "au_breaches:breach:e1362b51-9ec3-4844-8db8-167f2c996a9a": "2026-12-12",
   "au_breaches:breach:e21745a2-cc66-4b6d-8fc6-787c16297a57": "2026-12-19",
   "au_breaches:breach:e4354eb3-8f7c-428e-be12-d852032ede02": "2026-12-25",
+  "au_breaches:breach:e6c39cbc-09d2-4e13-9ca1-6139e3c2f113": "2026-12-31",
   "au_breaches:breach:e7b3dc34-f5f0-4a8b-981b-fabc0d40d67e": "2026-12-17",
   "au_breaches:breach:e9f7f15c-2258-4a5d-b628-9a140fd0d3bb": "2026-12-25",
   "au_breaches:breach:ea6d107a-ca61-4f38-ad5c-d1efc407759f": "2026-12-20",
@@ -2139,6 +2174,7 @@
   "au_breaches:breach:eeb66162-dcdc-4b6f-90e7-4cf2644ee449": "2026-12-12",
   "au_breaches:breach:ef770bff-d72b-4ba2-930a-c54cecc06407": "2026-12-12",
   "au_breaches:breach:f01ade4d-d794-484c-ab35-86b513315603": "2026-12-17",
+  "au_breaches:breach:f078527e-604d-4f78-b20c-70f2e6cff5e4": "2026-12-31",
   "au_breaches:breach:f35008d6-c6e3-4952-9e9a-856929e27c2f": "2026-12-22",
   "au_breaches:breach:f3f3091a-f3d8-437b-85a1-dcc27a21fd38": "2026-12-12",
   "au_breaches:breach:f40ca7b6-0499-4b6e-a069-99f7ea0ffe79": "2026-12-12",
@@ -2535,6 +2571,14 @@
    "last": "2026-12-25",
    "name": "Everlight Radiology",
    "orgs": 2,
+   "pending": [],
+   "source": "au_breaches"
+  },
+  "fasttrack360": {
+   "first": "2026-12-31",
+   "last": "2026-12-31",
+   "name": "FastTrack360",
+   "orgs": 1,
    "pending": [],
    "source": "au_breaches"
   },

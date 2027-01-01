@@ -410,6 +410,14 @@
     "sensitive": false,
     "status": "confirmed"
    },
+   "breach:8196f1ae-6f5d-4b15-8611-a01ab283e674": {
+    "date": "2026-12-31",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Plaud (AI voice recorder and note-taking company)",
+    "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
    "breach:82213efe-ba02-498d-8eb8-11dbe433a74f": {
     "date": "2026-12-21",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -584,7 +592,7 @@
     "org": "ConnectWise (Australian partner portal)",
     "people": null,
     "sensitive": false,
-    "status": "investigating"
+    "status": "resolved"
    },
    "breach:b917a1e2-073a-4163-9a60-b001eeb7400e": {
     "date": "2026-12-22",
@@ -593,6 +601,14 @@
     "people": null,
     "sensitive": false,
     "status": "confirmed"
+   },
+   "breach:bad2cc4d-3eab-448b-b21e-f427d1f26ced": {
+    "date": "2026-12-31",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Energy Queensland (recruitment service provider)",
+    "people": null,
+    "sensitive": false,
+    "status": "investigating"
    },
    "breach:be47853c-d4d4-4e7e-bfeb-2f95af14d1d0": {
     "date": "2026-12-21",
@@ -775,6 +791,14 @@
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
     "org": "Early Settler (furniture and homewares, Yotpo third-party breach)",
     "people": null,
+    "sensitive": false,
+    "status": "confirmed"
+   },
+   "breach:eae6d2b7-8a7c-485b-a3ab-fe911b7b1f79": {
+    "date": "2027-01-01",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "Chemist Warehouse (online payment records)",
+    "people": 4300,
     "sensitive": false,
     "status": "confirmed"
    },
@@ -2122,6 +2146,7 @@
   "au_breaches:breach:7ca013a8-ba46-4b27-9ba9-067f7315ef84": "2026-12-16",
   "au_breaches:breach:7f3fdb05-1528-4d70-9baa-cb65ac765a2b": "2026-12-15",
   "au_breaches:breach:80eb461f-9075-42c7-aa25-4365c0e4d587": "2026-12-12",
+  "au_breaches:breach:8196f1ae-6f5d-4b15-8611-a01ab283e674": "2027-01-01",
   "au_breaches:breach:82213efe-ba02-498d-8eb8-11dbe433a74f": "2026-12-25",
   "au_breaches:breach:82defdc6-ddd4-4b81-adc1-4c148ebca88f": "2026-12-23",
   "au_breaches:breach:83a0bf44-42a7-40aa-9b00-fe2f3e25e6d2": "2026-12-12",
@@ -2164,6 +2189,7 @@
   "au_breaches:breach:b62b2b05-22f3-4948-8756-e848375c0482": "2026-12-15",
   "au_breaches:breach:b81bfe9d-e529-44c0-8c14-da9e795226ff": "2026-12-28",
   "au_breaches:breach:b917a1e2-073a-4163-9a60-b001eeb7400e": "2026-12-24",
+  "au_breaches:breach:bad2cc4d-3eab-448b-b21e-f427d1f26ced": "2027-01-01",
   "au_breaches:breach:bb5c4d21-c349-4295-a9dc-30e9133e8d00": "2026-12-15",
   "au_breaches:breach:be47853c-d4d4-4e7e-bfeb-2f95af14d1d0": "2026-12-20",
   "au_breaches:breach:c0e3a1c2-2c46-43e2-b694-faf03ff3fd3c": "2026-12-24",
@@ -2204,6 +2230,7 @@
   "au_breaches:breach:e9f7f15c-2258-4a5d-b628-9a140fd0d3bb": "2026-12-25",
   "au_breaches:breach:ea6d107a-ca61-4f38-ad5c-d1efc407759f": "2026-12-20",
   "au_breaches:breach:ea76e369-346f-46b9-9850-30494f19b48a": "2026-12-22",
+  "au_breaches:breach:eae6d2b7-8a7c-485b-a3ab-fe911b7b1f79": "2027-01-01",
   "au_breaches:breach:ebcf1076-f263-411d-9822-ec6479c7a30d": "2026-12-12",
   "au_breaches:breach:ed29ebfb-bd3c-4180-8910-e25982be0908": "2026-12-12",
   "au_breaches:breach:eeb326af-0a1d-4b12-97c9-a5db69e19252": "2026-12-26",

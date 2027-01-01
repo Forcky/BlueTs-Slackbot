@@ -162,6 +162,14 @@
     "sensitive": true,
     "status": "confirmed"
    },
+   "breach:38322426-b633-4c8e-b991-b7a209a352b6": {
+    "date": "2027-01-01",
+    "link": "https://ironsights.com.au/australian-data-breach-tracker",
+    "org": "WA Department of Local Government, Industry Regulation and Safety (FuelWatch website)",
+    "people": null,
+    "sensitive": true,
+    "status": "investigating"
+   },
    "breach:39678b93-569b-4820-82e8-7eeba51e9302": {
     "date": "2026-12-18",
     "link": "https://ironsights.com.au/australian-data-breach-tracker",
@@ -2079,6 +2087,7 @@
   "au_breaches:breach:366215b8-8fd1-4190-a5fc-a62d63d4a594": "2026-12-17",
   "au_breaches:breach:37c80466-1f59-4778-98ef-fc2655159103": "2026-12-25",
   "au_breaches:breach:37ddb5b5-678d-455f-bba1-5fde122e235a": "2026-12-17",
+  "au_breaches:breach:38322426-b633-4c8e-b991-b7a209a352b6": "2027-01-01",
   "au_breaches:breach:3887e573-e9b3-42d7-ac96-4690646e5f34": "2026-12-12",
   "au_breaches:breach:38e72a3d-dc84-4e46-bf82-721d8f77dac8": "2026-12-12",
   "au_breaches:breach:39678b93-569b-4820-82e8-7eeba51e9302": "2026-12-18",

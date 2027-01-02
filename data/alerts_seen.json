@@ -2037,8 +2037,8 @@
   }
  },
  "failures": {
-  "citrix": 1,
-  "microsoft": 30
+  "citrix": 2,
+  "microsoft": 31
  },
  "seen": {
   "au_breaches:_seeded": "2026-12-14",

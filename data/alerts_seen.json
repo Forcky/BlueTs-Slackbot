@@ -2037,7 +2037,8 @@
   }
  },
  "failures": {
-  "microsoft": 26
+  "f5": 1,
+  "microsoft": 27
  },
  "seen": {
   "au_breaches:_seeded": "2026-12-14",
